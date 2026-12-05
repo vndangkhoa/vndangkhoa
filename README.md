@@ -61,7 +61,7 @@
 
 ### 📡 Live Radar &amp; Active Builds
 <!-- LATEST_REPO:START -->
-🔭 Currently building <a href="https://github.com/vndangkhoa/kv-download"><b>kv-download</b></a> — Mobile friendly video downloader
+🔭 Currently building <a href="https://github.com/vndangkhoa/kv-tidal"><b>kv-tidal</b></a> — High-Resolution Tidal & Qobuz Music Streaming & Downloader Platform for Synology NAS (Docker & Native SPK) with OpenSubsonic support
 <!-- LATEST_REPO:END -->
 
 - 🏗️ **Core Craft:** Scalable backend systems, high-concurrency Go services & responsive React/Next.js interfaces

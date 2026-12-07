@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Fetch and update latest project
         env:
@@ -39,8 +41,7 @@ jobs:
           git push
 
       - name: Sync to Forgejo
-        if: steps.check.outputs.changed == 'true'
+        env:
+          FORGEJO_TOKEN: ${{ secrets.FORGEJO_TOKEN }}
         run: |
-          git remote add forgejo https://vndangkhoa:${{ secrets.FORGEJO_TOKEN }}@git.khoavo.myds.me/vndangkhoa/vndangkhoa.git
-          git push forgejo main
-          git remote remove forgejo
+          git push "https://vndangkhoa:${FORGEJO_TOKEN}@git.khoavo.myds.me/vndangkhoa/vndangkhoa.git" HEAD:main

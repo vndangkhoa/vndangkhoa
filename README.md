@@ -61,7 +61,7 @@
 
 ### 📡 Live Radar &amp; Active Builds
 <!-- LATEST_REPO:START -->
-🔭 Currently building <a href="https://github.com/vndangkhoa/kv-tv"><b>kv-tv</b></a> — No description
+🔭 Currently building <a href="https://github.com/vndangkhoa/bb10-android7"><b>bb10-android7</b></a> — Clean-room Android 7.1.2 (API 25) userspace compatibility runtime for BlackBerry Passport
 <!-- LATEST_REPO:END -->
 
 - 🏗️ **Core Craft:** Scalable backend systems, high-concurrency Go services & responsive React/Next.js interfaces
